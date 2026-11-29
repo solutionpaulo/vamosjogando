@@ -6,6 +6,7 @@ heroImage: '../../assets/quanto-tempo-vai-levar-para-gta-7-ficar-pronto.webp'
 ogImage: '../../assets/og-quanto-tempo-vai-levar-para-gta-7-ficar-pronto.webp'
 sourceUrl: 'https://canaltech.com.br/games/quando-gta-7-vai-ser-lancado/'
 tags: ['Grand Theft Auto', 'Rockstar Games', 'Take-Two', 'Previsão']
+imageVerified: 'true'
 ---
 A recente chegada de GTA 6 ao PlayStation 5 e Xbox Series X|S, após mais de uma década de desenvolvimento e um silêncio quase ensurdecedor da Rockstar Games, reacendeu a discussão sobre os longos ciclos de produção da gigante dos games. Para muitos fãs brasileiros, acostumados com a cultura da pressa e da novidade, a espera por um novo Grand Theft Auto é quase um teste de paciência. Mas, e se a próxima espera for bem mais curta?
 
