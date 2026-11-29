@@ -6,6 +6,7 @@ heroImage: '../../assets/no-mans-sky-com-qssr-na-ps5-e-uma-diferenca-da-noite-pa
 ogImage: '../../assets/og-no-mans-sky-com-qssr-na-ps5-e-uma-diferenca-da-noite-para-o-dia.webp'
 sourceUrl: 'https://www.eurogamer.pt/no-mans-sky-com-qssr-na-ps5-e-uma-diferenca-da-noite-para-o-dia'
 tags: ['PlayStation 5', 'No Man''s Sky', 'QSSR', 'Atualização']
+imageVerified: 'true'
 ---
 No Man's Sky, o universo de exploração espacial que conquistou milhões com sua vasta galáxia e constantes atualizações, está prestes a receber uma das suas melhorias visuais mais significativas. Para os jogadores do PlayStation 5, a Hello Games promete uma revolução gráfica que elevará a experiência a um novo patamar, graças à implementação da tecnologia Quick Spectral Super Resolution (QSSR) da Sony.
 

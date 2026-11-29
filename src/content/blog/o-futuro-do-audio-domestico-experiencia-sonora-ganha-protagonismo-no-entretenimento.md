@@ -6,6 +6,7 @@ heroImage: '../../assets/o-futuro-do-audio-domestico-experiencia-sonora-ganha-pr
 ogImage: '../../assets/og-o-futuro-do-audio-domestico-experiencia-sonora-ganha-protagonismo-no-entretenimento.webp'
 sourceUrl: 'https://canaltech.com.br/casa-conectada/o-futuro-do-audio-domestico-experiencia-sonora-ganha-protagonismo-no-entretenimento/'
 tags: ['Áudio 3D', 'Imersão', 'Hardware Gaming', 'Tecnologia']
+imageVerified: 'true'
 ---
 Para nós, gamers, a imagem sempre foi rei. Telas de alta resolução, gráficos fotorrealistas e taxas de quadros altíssimas dominam as conversas. No entanto, há uma mudança sutil, mas poderosa, acontecendo nos bastidores do entretenimento doméstico: o áudio está ganhando um protagonismo sem precedentes, e a indústria de games é um dos principais motores dessa transformação. O que antes era considerado um diferencial de nicho para entusiastas está se tornando uma expectativa do consumidor comum, impulsionado pela necessidade de realismo e vantagem competitiva nos títulos mais recentes.
 
