@@ -6,6 +6,7 @@ heroImage: '../../assets/gta-6-como-derrotar-o-assassino-imortal-e-ganhar-muito-
 ogImage: '../../assets/og-gta-6-como-derrotar-o-assassino-imortal-e-ganhar-muito-dinheiro.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/gta-6-como-derrotar-o-assassino-imortal-e-ganhar-muito-dinheiro/'
 tags: ['GTA 6', 'Estratégia', 'Missões', 'Open World']
+imageVerified: 'true'
 ---
 A cada novo lançamento de Grand Theft Auto, a Rockstar Games não entrega apenas um mundo aberto gigantesco, mas também uma miríade de desafios e segredos que testam a perícia e a inteligência dos jogadores. Com GTA 6 no horizonte, a expectativa por essas camadas de profundidade é altíssima, e rumores sobre um enigmático "assassino imortal" já agitam a comunidade. Mas como transformar um inimigo aparentemente invencível em uma fonte de riqueza?
 
