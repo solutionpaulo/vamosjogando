@@ -6,6 +6,7 @@ heroImage: '../../assets/red-dead-redemption-2-lidera-vendas-da-semana-na-steam-
 ogImage: '../../assets/og-red-dead-redemption-2-lidera-vendas-da-semana-na-steam-veja-lista.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/pc-games/red-dead-redemption-2-lidera-vendas-da-semana-na-steam-veja-lista/'
 tags: ['Steam', 'Rockstar', 'PC Games']
+imageVerified: 'true'
 ---
 ## O Fenômeno de Red Dead Redemption 2 na Steam
 

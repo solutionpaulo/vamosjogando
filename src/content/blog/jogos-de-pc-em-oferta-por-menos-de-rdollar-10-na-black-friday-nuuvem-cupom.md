@@ -6,6 +6,7 @@ heroImage: '../../assets/jogos-de-pc-em-oferta-por-menos-de-rdollar-10-na-black-
 ogImage: '../../assets/og-jogos-de-pc-em-oferta-por-menos-de-rdollar-10-na-black-friday-nuuvem-cupom.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/pc-games/jogos-de-pc-em-oferta-por-menos-de-r-10-na-black-friday-nuuvem-cupom/'
 tags: ['PC', 'Steam', 'Promoções']
+imageVerified: 'true'
 ---
 ## Garanta seus jogos gastando pouco
 
