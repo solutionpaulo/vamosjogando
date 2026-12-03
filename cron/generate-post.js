@@ -6,9 +6,9 @@ import { feeds, parseFeed } from './feeds.js';
 import { generateJSON } from './llm.js';
 import { generateOgImage } from './generate-og.js';
 
-const AFFILIATE_ENABLED = false;
+const AFFILIATE_ENABLED = true;
 const AMAZON_TAG = '';
-const MERCADOLIVRE_ID = '';
+const MERCADOLIVRE_ID = 'RRMFA5-9HK8';
 
 function afiliadoUrlAmazon(termo) {
   const tag = AMAZON_TAG || 'seudotag-20';
