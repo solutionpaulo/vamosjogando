@@ -43,8 +43,9 @@ Para o público brasileiro, essas indicações prometem um The Game Awards 2026 
 
 Se você está pensando em adquirir o jogo ou um console para jogá-lo, confira as ofertas no Mercado Livre:
 
-- [Pesquisar PlayStation 5](https://www.mercadolivre.com.br/playstation-5)
-- [Pesquisar Xbox Series X](https://www.mercadolivre.com.br/xbox-series-x)
-- [Todos os Jogos](https://www.mercadolivre.com.br/jogos)
+- [GTA 6](https://meli.la/27MjeLW)
+- [PlayStation 5](https://meli.la/27MjeLW)
+- [Xbox Series X](https://meli.la/27MjeLW)
+- [Todos os Jogos](https://meli.la/27MjeLW)
 
-*Divulgação: links para o Mercado Livre. Você não paga nada a mais e ajuda o Vamos Jogando.*
+*Divulgação: links afiliados Meli.la. Você não paga nada a mais e ajuda o Vamos Jogando.*
