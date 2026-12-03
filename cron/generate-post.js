@@ -24,6 +24,7 @@ const PALAVRAS_PRODUTO = [
   'console', 'controle', 'headset', 'fone', 'teclado', 'mouse',
   'monitor', 'cadeira', 'mesa', 'ssd', 'hd', 'placa de vídeo',
   'processador', 'memória ram', 'notebook gamer', 'tv',
+  'games', 'jogos', 'game', 'play', 'gta',
 ];
 
 function detectarProduto(titulo, tags) {

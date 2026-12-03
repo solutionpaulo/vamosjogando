@@ -27,3 +27,11 @@ As expectativas são tão elevadas que o título é frequentemente comparado a o
 ## A Análise do Vamos Jogando: O Que Esperar?
 
 Para nós, aqui no Vamos Jogando, esses vazamentos, embora não oficiais, são um termômetro claro do que está por vir. A recepção inicial, mesmo que em caráter não oficial, aponta para um jogo que não só atenderá, mas talvez superará as altíssimas expectativas. Para o mercado brasileiro, isso significa um impacto cultural e econômico gigantesco, com o título provavelmente dominando as conversas e vendas por meses a fio. A Rockstar está prestes a fazer história novamente, e nós estaremos aqui para acompanhar cada detalhe.
+
+### 🛒 Procurando onde comprar?
+
+Se você está pensando em adquirir o jogo, confira as ofertas:
+
+- [Buscar no Mercado Livre](https://www.mercadolivre.com.br/gta-6#D=D&mllib=RRMFA5-9HK8)
+
+*Links de afiliado — você não paga nada a mais, e ajuda o Vamos Jogando.*

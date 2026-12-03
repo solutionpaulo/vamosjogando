@@ -39,3 +39,11 @@ A Rockstar Games é um dos maiores estúdios do planeta, com um histórico de ac
 O jogo da Rockstar venderá milhões de unidades, gerando um impacto financeiro e cultural sem precedentes, superando qualquer obra já lançada em diversas mídias. Esse é o verdadeiro peso de Grand Theft Auto VI, e sua reputação é tal que nem mesmo polêmicas ou ações anti-consumidor recentes foram capazes de arranhá-la. Contudo, o sucesso comercial estrondoso e a aclamação crítica não se traduzem automaticamente em um número recorde de estatuetas do TGA, especialmente quando as regras do jogo favorecem a diversidade de produções.
 
 Para a comunidade gamer brasileira, essa discussão reflete a complexidade das premiações na indústria. Enquanto o impacto cultural e de vendas de GTA 6 é inegável e talvez mais palpável para a maioria dos jogadores, a corrida por recordes em premiações como o The Game Awards mostra que há outros fatores em jogo além da pura grandiosidade ou qualidade técnica. É uma lembrança de que o reconhecimento da crítica nem sempre segue a mesma trilha do sucesso de bilheteria, e que a inclusão de diferentes perfis de jogos enriquece a celebração anual.
+
+### 🛒 Procurando onde comprar?
+
+Se você está pensando em adquirir o jogo, confira as ofertas:
+
+- [Buscar no Mercado Livre](https://www.mercadolivre.com.br/gta-6#D=D&mllib=RRMFA5-9HK8)
+
+*Links de afiliado — você não paga nada a mais, e ajuda o Vamos Jogando.*
