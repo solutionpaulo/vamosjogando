@@ -39,10 +39,12 @@ Outras editoras de destaque incluem:
 
 Para o público brasileiro, essas indicações prometem um The Game Awards 2026 repleto de discussões e torcidas acaloradas. A possibilidade de um GTA 6 levando múltiplos prêmios é empolgante, dada a popularidade massiva da franquia no país. Contudo, a presença forte de um clássico como Zelda Remake no GOTY adiciona uma camada extra de emoção, tocando na nostalgia de muitos gamers. A força da Nintendo e Capcom, juntamente com a visibilidade de estúdios independentes como Annapurna, mostra um mercado vibrante e diverso, que só beneficia os jogadores. Preparem-se para 10 de dezembro, a partir das 21h30 (horário de Brasília), pois o "Oscar dos Games" será imperdível!
 
-### 🛒 Procurando onde comprar?
+### 🛒 Onde encontrar?
 
-Se você está pensando em adquirir o jogo ou produtos relacionados, confira as ofertas:
+Se você está pensando em adquirir o jogo ou um console para jogá-lo, confira as ofertas no Mercado Livre:
 
-- [Buscar no Mercado Livre](https://www.mercadolivre.com.br/gta-6#D=D&mllib=RRMFA5-9HK8)
+- [Pesquisar PlayStation 5](https://www.mercadolivre.com.br/playstation-5)
+- [Pesquisar Xbox Series X](https://www.mercadolivre.com.br/xbox-series-x)
+- [Todos os Jogos](https://www.mercadolivre.com.br/jogos)
 
-*Links de afiliado — você não paga nada a mais, e ajuda o Vamos Jogando.*
+*Divulgação: links para o Mercado Livre. Você não paga nada a mais e ajuda o Vamos Jogando.*

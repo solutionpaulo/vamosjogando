@@ -28,10 +28,12 @@ As expectativas são tão elevadas que o título é frequentemente comparado a o
 
 Para nós, aqui no Vamos Jogando, esses vazamentos, embora não oficiais, são um termômetro claro do que está por vir. A recepção inicial, mesmo que em caráter não oficial, aponta para um jogo que não só atenderá, mas talvez superará as altíssimas expectativas. Para o mercado brasileiro, isso significa um impacto cultural e econômico gigantesco, com o título provavelmente dominando as conversas e vendas por meses a fio. A Rockstar está prestes a fazer história novamente, e nós estaremos aqui para acompanhar cada detalhe.
 
-### 🛒 Procurando onde comprar?
+### 🛒 Onde encontrar?
 
-Se você está pensando em adquirir o jogo, confira as ofertas:
+Se você está pensando em adquirir o jogo ou um console para jogá-lo, confira as ofertas no Mercado Livre:
 
-- [Buscar no Mercado Livre](https://www.mercadolivre.com.br/gta-6#D=D&mllib=RRMFA5-9HK8)
+- [Pesquisar PlayStation 5](https://www.mercadolivre.com.br/playstation-5)
+- [Pesquisar Xbox Series X](https://www.mercadolivre.com.br/xbox-series-x)
+- [Todos os Jogos](https://www.mercadolivre.com.br/jogos)
 
-*Links de afiliado — você não paga nada a mais, e ajuda o Vamos Jogando.*
+*Divulgação: links para o Mercado Livre. Você não paga nada a mais e ajuda o Vamos Jogando.*

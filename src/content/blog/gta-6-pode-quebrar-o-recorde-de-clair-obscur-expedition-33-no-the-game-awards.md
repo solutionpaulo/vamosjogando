@@ -40,10 +40,12 @@ O jogo da Rockstar venderá milhões de unidades, gerando um impacto financeiro 
 
 Para a comunidade gamer brasileira, essa discussão reflete a complexidade das premiações na indústria. Enquanto o impacto cultural e de vendas de GTA 6 é inegável e talvez mais palpável para a maioria dos jogadores, a corrida por recordes em premiações como o The Game Awards mostra que há outros fatores em jogo além da pura grandiosidade ou qualidade técnica. É uma lembrança de que o reconhecimento da crítica nem sempre segue a mesma trilha do sucesso de bilheteria, e que a inclusão de diferentes perfis de jogos enriquece a celebração anual.
 
-### 🛒 Procurando onde comprar?
+### 🛒 Onde encontrar?
 
-Se você está pensando em adquirir o jogo, confira as ofertas:
+Se você está pensando em adquirir o jogo ou um console para jogá-lo, confira as ofertas no Mercado Livre:
 
-- [Buscar no Mercado Livre](https://www.mercadolivre.com.br/gta-6#D=D&mllib=RRMFA5-9HK8)
+- [Pesquisar PlayStation 5](https://www.mercadolivre.com.br/playstation-5)
+- [Pesquisar Xbox Series X](https://www.mercadolivre.com.br/xbox-series-x)
+- [Todos os Jogos](https://www.mercadolivre.com.br/jogos)
 
-*Links de afiliado — você não paga nada a mais, e ajuda o Vamos Jogando.*
+*Divulgação: links para o Mercado Livre. Você não paga nada a mais e ajuda o Vamos Jogando.*
