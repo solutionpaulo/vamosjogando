@@ -6,6 +6,7 @@ heroImage: '../../assets/vem-ai-as-finais-da-gran-turismo-world-series-2026-saib
 ogImage: '../../assets/og-vem-ai-as-finais-da-gran-turismo-world-series-2026-saiba-tudo-sobre-o-evento.webp'
 sourceUrl: 'https://meups.com.br/noticias/gran-turismo-world-series-2026-finais-toquio/'
 tags: ['Playstation', 'Gran Turismo', 'Esports', 'Racing']
+imageVerified: 'true'
 ---
 ## O palco das grandes decisões
 

@@ -6,6 +6,7 @@ heroImage: '../../assets/apos-deixar-o-xbox-state-of-decay-3-ganha-nova-publishe
 ogImage: '../../assets/og-apos-deixar-o-xbox-state-of-decay-3-ganha-nova-publisher-e-data-de-estreia-no-pc.webp'
 sourceUrl: 'https://canaltech.com.br/games/apos-deixar-o-xbox-state-of-decay-3-ganha-nova-publisher-e-data-de-estreia-no-pc/'
 tags: ['Xbox', 'PlayStation', 'Steam', 'PC']
+imageVerified: 'true'
 ---
 ## Uma nova fase para a Undead Labs
 
