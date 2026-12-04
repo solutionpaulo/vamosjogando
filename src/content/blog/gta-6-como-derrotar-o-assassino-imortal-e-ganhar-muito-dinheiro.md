@@ -29,13 +29,11 @@ Enfrentar uma ameaça que se recusa a morrer exige mais do que apenas uma rajada
 
 Para a comunidade brasileira de GTA, que é apaixonada por desvendar cada segredo e otimizar cada segundo de jogo, a presença de um "assassino imortal" é um prato cheio. Esses elementos não apenas adicionam longevidade ao título, mas também fomentam discussões online, guias colaborativos e a famosa "caça a easter eggs" que tanto engaja. Além disso, a possibilidade de "farmar" dinheiro de forma eficiente é sempre bem-vinda em um jogo onde a aquisição de carros de luxo, propriedades e personalizações demanda um bom capital. Desafios assim reforçam o senso de comunidade e a profundidade que esperamos de um título da Rockstar, transformando cada enigma em uma oportunidade de exploração e, claro, de muita diversão.
 
-### 🛒 Onde encontrar?
+### 🛒 Procurando onde comprar?
 
-Se você está pensando em adquirir o jogo ou um console para jogá-lo, confira as ofertas no Mercado Livre:
+Se você está pensando em adquirir produtos relacionados ao assunto, confira as ofertas:
 
-- [GTA 6](https://meli.la/27MjeLW)
-- [PlayStation 5](https://meli.la/27MjeLW)
-- [Xbox Series X](https://meli.la/27MjeLW)
-- [Todos os Jogos](https://meli.la/27MjeLW)
+- [Buscar na Amazon](https://www.amazon.com.br/s?k=gta&tag=seudotag-20)
+- [Buscar no Mercado Livre](https://meli.la/1MJ6zB1)
 
-*Divulgação: links afiliados Meli.la. Você não paga nada a mais e ajuda o Vamos Jogando.*
+*Links de afiliado — você não paga nada a mais, e ajuda o Vamos Jogando.*

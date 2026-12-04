@@ -32,7 +32,7 @@ Para o público brasileiro, que consome vorazmente jogos de ação e estratégia
 Se você está pensando em adquirir produtos relacionados ao assunto, confira as ofertas:
 
 - [Buscar na Amazon](https://www.amazon.com.br/s?k=play&tag=seudotag-20)
-- [Buscar no Mercado Livre](https://www.mercadolivre.com.br/play/#D=D&mllib=RRMFA5-9HK8)
+- [Buscar no Mercado Livre](https://meli.la/1XxuvzP)
 
 *Links de afiliado — você não paga nada a mais, e ajuda o Vamos Jogando.*
 

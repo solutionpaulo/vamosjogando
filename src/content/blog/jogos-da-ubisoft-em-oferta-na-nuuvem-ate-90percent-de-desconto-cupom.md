@@ -32,7 +32,7 @@ Com o custo de vida em alta e os lançamentos batendo preços recordes, iniciati
 Se você está pensando em adquirir produtos relacionados ao assunto, confira as ofertas:
 
 - [Buscar na Amazon](https://www.amazon.com.br/s?k=jogos&tag=seudotag-20)
-- [Buscar no Mercado Livre](https://www.mercadolivre.com.br/jogos/#D=D&mllib=RRMFA5-9HK8)
+- [Buscar no Mercado Livre](https://meli.la/1XxuvzP)
 
 *Links de afiliado — você não paga nada a mais, e ajuda o Vamos Jogando.*
 
