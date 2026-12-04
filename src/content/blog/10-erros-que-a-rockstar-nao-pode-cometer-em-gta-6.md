@@ -30,3 +30,12 @@ Apesar de ser um lançamento global, o impacto de GTA 6 no Brasil é particularm
 
 ## Nossa Análise: O Futuro de Vice City e a Legacy da Rockstar
 GTA 6 tem o potencial de ser mais do que apenas um jogo; pode ser um marco para a indústria. A Rockstar detém a chave para redefinir o que esperamos de um mundo aberto, mas isso exige atenção meticulosa aos detalhes e uma escuta ativa à sua base de fãs. Evitar esses dez erros não é apenas uma questão de agradar os jogadores, mas de solidificar o legado de uma das maiores desenvolvedoras de games da história e garantir que Vice City seja, de fato, a experiência definitiva para todos nós.
+
+### 🛒 Procurando onde comprar?
+
+Se você está pensando em adquirir produtos relacionados ao assunto, confira as ofertas:
+
+- [Buscar na Amazon](https://www.amazon.com.br/s?k=gta&tag=seudotag-20)
+- [Buscar no Mercado Livre](https://meli.la/1MJ6zB1)
+
+*Links de afiliado — você não paga nada a mais, e ajuda o Vamos Jogando.*

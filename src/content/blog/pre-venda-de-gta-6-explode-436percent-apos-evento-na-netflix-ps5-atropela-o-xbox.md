@@ -29,3 +29,12 @@ A rivalidade entre consoles se intensificou, e os números falam por si. No mesm
 ## A Nossa Análise: O Futuro do Mercado Brasileiro
 
 Para o mercado brasileiro, esse cenário de pré-vendas estratosféricas e a clara preferência pelo PS5 reforçam algumas tendências. Primeiro, o poder de jogos AAA como GTA 6 em mover um volume financeiro gigantesco, mesmo com preços elevados. A disposição dos jogadores em adquirir a versão mais cara do jogo, por R$ 550, sinaliza a valorização do produto e a confiança na franquia. Segundo, a influência da parceria entre desenvolvedoras e fabricantes de console, como a Rockstar e a Sony, continua sendo um fator decisivo na decisão de compra. Isso pode solidificar ainda mais a liderança do PlayStation 5 no Brasil, incentivando investimentos em exclusividade e marketing focado na plataforma. O Xbox precisará de uma estratégia muito mais agressiva para competir no lançamento, ou se arrisca a ficar ainda mais para trás na corrida da nova geração.
+
+### 🛒 Procurando onde comprar?
+
+Se você está pensando em adquirir produtos relacionados ao assunto, confira as ofertas:
+
+- [Buscar na Amazon](https://www.amazon.com.br/s?k=gta&tag=seudotag-20)
+- [Buscar no Mercado Livre](https://meli.la/1MJ6zB1)
+
+*Links de afiliado — você não paga nada a mais, e ajuda o Vamos Jogando.*

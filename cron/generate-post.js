@@ -6,9 +6,7 @@ import { feeds, parseFeed } from './feeds.js';
 import { generateJSON } from './llm.js';
 import { generateOgImage } from './generate-og.js';
 
-const AFFILIATE_ENABLED = true;
-const AMAZON_TAG = '';
-const MERCADOLIVRE_ID = 'RRMFA5-9HK8';
+import { AFFILIATE_ENABLED, AMAZON_TAG, MERCADOLIVRE_ID } from '../src/affiliates';
 
 function afiliadoUrlAmazon(termo) {
   const tag = AMAZON_TAG || 'seudotag-20';
@@ -16,8 +14,14 @@ function afiliadoUrlAmazon(termo) {
 }
 
 function afiliadoUrlMercadoLivre(termo) {
-  const id = MERCADOLIVRE_ID || 'seu_id';
-  return `https://www.mercadolivre.com.br/${encodeURIComponent(termo)}/#D=D&mllib=${id}`;
+  // Link padrão Mercado Livre (novo formato - aceito pela plataforma)
+  const lower = termo.toLowerCase();
+  // GTA 6 tem link específico da campanha (antigo)
+  if (lower.includes('gta 6') || lower.includes('gta6') || lower === 'gta') {
+    return 'https://meli.la/1MJ6zB1';
+  }
+  // Link padrão para todos os outros produtos
+  return 'https://meli.la/1XxuvzP';
 }
 
 const PALAVRAS_PRODUTO = [

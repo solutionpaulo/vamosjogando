@@ -1,7 +1,7 @@
-export const AFFILIATE_ENABLED = false
+export const AFFILIATE_ENABLED = true
 
-export const AMAZON_TAG = ''
-export const MERCADOLIVRE_ID = ''
+export const AMAZON_TAG = 'seudotag-20'
+export const MERCADOLIVRE_ID = 'RRMFA5-9HK8'
 
 export function amazonUrl(termo: string): string {
   const tag = AMAZON_TAG || 'seudotag-20'
