@@ -6,6 +6,7 @@ heroImage: '../../assets/fourteen-years-of-flames-novo-jogo-chines-promete-guerr
 ogImage: '../../assets/og-fourteen-years-of-flames-novo-jogo-chines-promete-guerra-realista.webp'
 sourceUrl: 'https://meups.com.br/noticias/fourteen-years-of-flames-novo-jogo-chines-promete-guerra-realista/'
 tags: ['PlayStation', 'FPS', 'RPG']
+imageVerified: 'true'
 ---
 ## O peso histórico e a proposta do jogo
 

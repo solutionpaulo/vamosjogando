@@ -6,6 +6,7 @@ heroImage: '../../assets/jogos-da-ubisoft-em-oferta-na-nuuvem-ate-90percent-de-d
 ogImage: '../../assets/og-jogos-da-ubisoft-em-oferta-na-nuuvem-ate-90percent-de-desconto-cupom.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/pc-games/jogos-da-ubisoft-em-oferta-na-nuuvem-ate-90-de-desconto-cupom/'
 tags: ['PC', 'Ubisoft', 'Steam', 'Promoção']
+imageVerified: 'true'
 ---
 ## A grande chance para atualizar a biblioteca
 
