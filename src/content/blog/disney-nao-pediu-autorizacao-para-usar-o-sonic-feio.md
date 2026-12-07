@@ -6,6 +6,7 @@ heroImage: '../../assets/disney-nao-pediu-autorizacao-para-usar-o-sonic-feio.web
 ogImage: '../../assets/og-disney-nao-pediu-autorizacao-para-usar-o-sonic-feio.webp'
 sourceUrl: 'https://www.eurogamer.pt/disney-nao-pediu-autorizacao-para-usar-o-sonic-feio'
 tags: ['Sonic', 'Disney', 'Sega', 'Cinema']
+imageVerified: 'true'
 ---
 ## A surpresa no filme de Tico e Teco
 

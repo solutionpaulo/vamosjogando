@@ -6,6 +6,7 @@ heroImage: '../../assets/persona-1-remake-e-do-interesse-da-atlus.webp'
 ogImage: '../../assets/og-persona-1-remake-e-do-interesse-da-atlus.webp'
 sourceUrl: 'https://www.eurogamer.pt/persona-1-remake-e-do-interesse-da-atlus'
 tags: ['RPG', 'PlayStation', 'Atlus']
+imageVerified: 'true'
 ---
 ## O peso dos clássicos da Atlus
 
