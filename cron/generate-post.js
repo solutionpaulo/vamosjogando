@@ -6,7 +6,7 @@ import { feeds, parseFeed } from './feeds.js';
 import { generateJSON } from './llm.js';
 import { generateOgImage } from './generate-og.js';
 
-import { AFFILIATE_ENABLED, AMAZON_TAG, MERCADOLIVRE_ID } from '../src/affiliates';
+import { AFFILIATE_ENABLED, AMAZON_TAG, MERCADOLIVRE_ID } from '../src/affiliates.js';
 
 function afiliadoUrlAmazon(termo) {
   const tag = AMAZON_TAG || 'seudotag-20';
