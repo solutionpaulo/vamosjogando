@@ -6,6 +6,7 @@ heroImage: '../../assets/instagram-vai-alertar-pais-se-adolescentes-interagirem-
 ogImage: '../../assets/og-instagram-vai-alertar-pais-se-adolescentes-interagirem-com-contas-suspeitas-de-sextorsao.webp'
 sourceUrl: 'https://canaltech.com.br/apps/instagram-vai-alertar-pais-se-adolescentes-interagirem-com-contas-suspeitas-de-sextorsao/'
 tags: ['Instagram', 'Meta', 'Segurança Digital']
+imageVerified: 'true'
 ---
 ## A segurança em foco nas redes sociais
 

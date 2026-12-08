@@ -6,6 +6,7 @@ heroImage: '../../assets/sony-pode-transformar-momentos-de-streamers-em-experien
 ogImage: '../../assets/og-sony-pode-transformar-momentos-de-streamers-em-experiencias-jogaveis.webp'
 sourceUrl: 'https://meups.com.br/noticias/sony-transformar-momentos-streamers-experiencias-jogaveis/'
 tags: ['PlayStation', 'Sony', 'Streaming']
+imageVerified: 'true'
 ---
 ## A inovação por trás das lives
 
