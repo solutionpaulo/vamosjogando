@@ -2,10 +2,11 @@
 title: 'League of Legends e TFT chegam oficialmente ao Roblox'
 description: 'Riot Games aposta na plataforma Roblox para lançar versões acessíveis de LoL e Teamfight Tactics, expandindo seu alcance para novos públicos.'
 pubDate: 'Tue Dec 08 2026'
-heroImage: '../../assets/blog-placeholder-5.jpg'
+heroImage: '../../assets/roblox-ganha-versoes-de-league-of-legends-e-tft.webp'
 ogImage: '../../assets/og-roblox-ganha-versoes-de-league-of-legends-e-tft.webp'
 sourceUrl: 'https://meups.com.br/noticias/roblox-ganha-versoes-de-league-of-legends-e-tft/'
 tags: ['League of Legends', 'Riot Games', 'Roblox']
+imageVerified: 'true'
 ---
 ## A expansão da Riot Games para o Roblox
 

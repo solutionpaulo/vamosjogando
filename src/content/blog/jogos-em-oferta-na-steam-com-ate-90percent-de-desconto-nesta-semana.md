@@ -6,6 +6,7 @@ heroImage: '../../assets/jogos-em-oferta-na-steam-com-ate-90percent-de-desconto-
 ogImage: '../../assets/og-jogos-em-oferta-na-steam-com-ate-90percent-de-desconto-nesta-semana.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/pc-games/jogos-em-oferta-na-steam-com-ate-90-de-desconto-nesta-semana-40/'
 tags: ['Steam', 'PC', 'Promoção']
+imageVerified: 'true'
 ---
 ## Garimpo na Steam: A hora de economizar
 
