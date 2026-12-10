@@ -6,6 +6,7 @@ heroImage: '../../assets/mais-caro-do-mundo-conheca-o-pc-que-custa-mais-de-rdoll
 ogImage: '../../assets/og-mais-caro-do-mundo-conheca-o-pc-que-custa-mais-de-rdollar-700-mil.webp'
 sourceUrl: 'https://www.adrenaline.com.br/ia/mais-caro-do-mundo-conheca-o-pc-que-custa-mais-de-r-700-mil/'
 tags: ['Hardware', 'NVIDIA', 'PC Gamer']
+imageVerified: 'true'
 ---
 ## O monstro de 700 mil reais
 

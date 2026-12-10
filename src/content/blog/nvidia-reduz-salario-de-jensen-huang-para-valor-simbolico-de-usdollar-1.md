@@ -6,6 +6,7 @@ heroImage: '../../assets/nvidia-reduz-salario-de-jensen-huang-para-valor-simboli
 ogImage: '../../assets/og-nvidia-reduz-salario-de-jensen-huang-para-valor-simbolico-de-usdollar-1.webp'
 sourceUrl: 'https://www.adrenaline.com.br/nvidia/nvidia-reduz-salario-de-jensen-huang-para-valor-simbolico-de-us-1/'
 tags: ['NVIDIA', 'Hardware', 'PC Gaming']
+imageVerified: 'true'
 ---
 ## Uma medida simbólica no topo
 A NVIDIA surpreendeu o mercado financeiro ao anunciar que o CEO Jensen Huang terá seu salário reduzido para apenas US$ 1 até o final do ano fiscal de 2028. Essa prática, comum entre executivos de grandes empresas de tecnologia, desloca o foco da remuneração fixa para o desempenho a longo prazo da companhia.
