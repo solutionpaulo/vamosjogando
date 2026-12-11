@@ -6,6 +6,7 @@ heroImage: '../../assets/injustice-3-e-anunciado-para-abril-com-batman-e-superma
 ogImage: '../../assets/og-injustice-3-e-anunciado-para-abril-com-batman-e-superman-caindo-na-porrada.webp'
 sourceUrl: 'https://meups.com.br/noticias/injustice-3-anunciado-batman-e-superman-porrada/'
 tags: ['PlayStation', 'Xbox', 'Nintendo', 'PC']
+imageVerified: 'true'
 ---
 ## O retorno da pancadaria da DC
 

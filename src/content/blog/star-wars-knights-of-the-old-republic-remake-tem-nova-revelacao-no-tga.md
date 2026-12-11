@@ -6,6 +6,7 @@ heroImage: '../../assets/star-wars-knights-of-the-old-republic-remake-tem-nova-r
 ogImage: '../../assets/og-star-wars-knights-of-the-old-republic-remake-tem-nova-revelacao-no-tga.webp'
 sourceUrl: 'https://meups.com.br/noticias/star-wars-knights-of-the-old-republic-remake-tga-26/'
 tags: ['PlayStation', 'RPG', 'Star Wars']
+imageVerified: 'true'
 ---
 ## O retorno dos clássicos a galáxia
 
