@@ -6,6 +6,7 @@ heroImage: '../../assets/1212-amazon-oferece-20percent-em-jogos-de-ps5.webp'
 ogImage: '../../assets/og-1212-amazon-oferece-20percent-em-jogos-de-ps5.webp'
 sourceUrl: 'https://meups.com.br/promocoes/12-12-amazon-oferece-20-em-jogos-de-ps5/'
 tags: ['PlayStation', 'Sony', 'Promoção']
+imageVerified: 'true'
 ---
 ## A oportunidade que faltava para sua biblioteca
 

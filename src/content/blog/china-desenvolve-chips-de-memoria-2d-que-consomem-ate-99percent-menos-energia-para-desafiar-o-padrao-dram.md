@@ -2,10 +2,11 @@
 title: 'China revoluciona mercado com memória 2D que gasta 99% menos'
 description: 'Nova tecnologia da Changying Ultra-Memory promete unir velocidade de DRAM, retenção sem energia e eficiência energética extrema.'
 pubDate: 'Sat Dec 12 2026'
-heroImage: '../../assets/blog-placeholder-4.jpg'
+heroImage: '../../assets/og-china-desenvolve-chips-de-memoria-2d-que-consomem-ate-99percent-menos-energia-para-desafiar-o-padrao-dram.webp'
 ogImage: '../../assets/og-china-desenvolve-chips-de-memoria-2d-que-consomem-ate-99percent-menos-energia-para-desafiar-o-padrao-dram.webp'
 sourceUrl: 'https://www.adrenaline.com.br/hardware/china-desenvolve-chips-de-memoria-2d-que-consomem-ate-99-menos-energia-para-desafiar-o-padrao-dram/'
 tags: ['Hardware', 'PC', 'Tecnologia']
+imageVerified: 'true'
 ---
 ## A revolução da memória 2D na China
 
