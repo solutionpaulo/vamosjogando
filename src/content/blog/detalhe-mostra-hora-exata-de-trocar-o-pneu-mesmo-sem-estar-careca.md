@@ -6,6 +6,7 @@ heroImage: '../../assets/detalhe-mostra-hora-exata-de-trocar-o-pneu-mesmo-sem-es
 ogImage: '../../assets/og-detalhe-mostra-hora-exata-de-trocar-o-pneu-mesmo-sem-estar-careca.webp'
 sourceUrl: 'https://canaltech.com.br/carros/detalhe-mostra-hora-exata-de-trocar-o-pneu-mesmo-sem-estar-careca/'
 tags: ['Carros', 'Segurança', 'Manutenção']
+imageVerified: 'true'
 ---
 ## Entendendo o desgaste além da borracha
 

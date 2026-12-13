@@ -6,6 +6,7 @@ heroImage: '../../assets/a-historia-de-o-longo-dia-das-bruxas-e-como-a-hq-pode-i
 ogImage: '../../assets/og-a-historia-de-o-longo-dia-das-bruxas-e-como-a-hq-pode-inspirar-batman-parte-2.webp'
 sourceUrl: 'https://canaltech.com.br/entretenimento/como-longo-dia-das-bruxas-pode-inspirar-batman-parte-2/'
 tags: ['DC Comics', 'Batman', 'Cinema']
+imageVerified: 'true'
 ---
 ## O peso de um clássico nos cinemas
 
