@@ -6,6 +6,7 @@ heroImage: '../../assets/remake-de-bioshock-foi-feito-com-a-consultoria-de-ken-l
 ogImage: '../../assets/og-remake-de-bioshock-foi-feito-com-a-consultoria-de-ken-levine.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/remake-de-bioshock-foi-feito-com-a-consultoria-de-ken-levine/'
 tags: ['FPS', 'PlayStation', 'Xbox', 'PC']
+imageVerified: 'true'
 ---
 ## O retorno de Ken Levine a Rapture
 

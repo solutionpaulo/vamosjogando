@@ -6,6 +6,7 @@ heroImage: '../../assets/o-que-sao-os-sentinelas-conheca-a-historia-dos-robos-ca
 ogImage: '../../assets/og-o-que-sao-os-sentinelas-conheca-a-historia-dos-robos-cacadores-de-mutantes-da-marvel.webp'
 sourceUrl: 'https://canaltech.com.br/entretenimento/o-que-sao-os-sentinelas-robos-cacadores-de-mutantes-marvel/'
 tags: ['Marvel', 'Wolverine', 'X-Men', 'Cinema']
+imageVerified: 'true'
 ---
 ## A origem das máquinas assassinas
 
