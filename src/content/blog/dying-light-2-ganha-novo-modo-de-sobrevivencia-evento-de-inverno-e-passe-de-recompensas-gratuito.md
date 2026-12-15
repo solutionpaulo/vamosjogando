@@ -6,6 +6,7 @@ heroImage: '../../assets/dying-light-2-ganha-novo-modo-de-sobrevivencia-evento-d
 ogImage: '../../assets/og-dying-light-2-ganha-novo-modo-de-sobrevivencia-evento-de-inverno-e-passe-de-recompensas-gratuito.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/dying-light-2-modo-sobrevivencia/'
 tags: ['PlayStation', 'Xbox', 'Steam', 'PC']
+imageVerified: 'true'
 ---
 ## O peso da sobrevivência em Harran
 

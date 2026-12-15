@@ -6,6 +6,7 @@ heroImage: '../../assets/tres-jogos-classicos-de-snes-chegando-ao-nintendo-switc
 ogImage: '../../assets/og-tres-jogos-classicos-de-snes-chegando-ao-nintendo-switch-1-and-2.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/nintendo/tres-jogos-classicos-de-snes-chegando-ao-nintendo-switch-1-2/'
 tags: ['Nintendo', 'SNES', 'Retro']
+imageVerified: 'true'
 ---
 ## A nostalgia está de volta ao Switch
 
