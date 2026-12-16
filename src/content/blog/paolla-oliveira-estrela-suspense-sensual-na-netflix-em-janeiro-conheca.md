@@ -6,6 +6,7 @@ heroImage: '../../assets/paolla-oliveira-estrela-suspense-sensual-na-netflix-em-
 ogImage: '../../assets/og-paolla-oliveira-estrela-suspense-sensual-na-netflix-em-janeiro-conheca.webp'
 sourceUrl: 'https://canaltech.com.br/entretenimento/paolla-oliveira-estrela-suspense-sensual-na-netflix-em-janeiro-conheca/'
 tags: ['Netflix', 'Cinema', 'Brasil']
+imageVerified: 'true'
 ---
 ## O novo thriller nacional da Netflix
 

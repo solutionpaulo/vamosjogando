@@ -2,10 +2,11 @@
 title: 'Steam libera promoção com jogos por menos de R$ 10 e descontos de até 90%'
 description: 'A plataforma da Valve traz uma nova seleção de jogos para PC com preços extremamente baixos por tempo limitado.'
 pubDate: 'Wed Dec 16 2026'
-heroImage: '../../assets/blog-placeholder-2.jpg'
+heroImage: '../../assets/jogos-em-oferta-na-steam-por-menos-de-rdollar-10-ate-90percent-de-desconto.webp'
 ogImage: '../../assets/og-jogos-em-oferta-na-steam-por-menos-de-rdollar-10-ate-90percent-de-desconto.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/pc-games/jogos-em-oferta-na-steam-por-menos-de-r-10-ate-90-de-desconto-3/'
 tags: ['Steam', 'PC', 'Valve', 'Promoções']
+imageVerified: 'true'
 ---
 ## Garimpo na Steam: Jogos baratinhos para o seu PC
 
