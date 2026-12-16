@@ -6,6 +6,7 @@ heroImage: '../../assets/como-hackers-usam-ia-para-roubar-dados-intimos-e-extorq
 ogImage: '../../assets/og-como-hackers-usam-ia-para-roubar-dados-intimos-e-extorquir-vitimas.webp'
 sourceUrl: 'https://canaltech.com.br/seguranca/como-hackers-usam-ia-para-roubar-dados-intimos-e-extorquir-vitimas/'
 tags: ['Segurança', 'Cibercrime', 'Tecnologia']
+imageVerified: 'true'
 ---
 ## A Revolução Sombria da Inteligência Artificial
 

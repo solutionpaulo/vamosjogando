@@ -6,6 +6,7 @@ heroImage: '../../assets/os-jogos-que-mais-queremos-jogar-em-2027.webp'
 ogImage: '../../assets/og-os-jogos-que-mais-queremos-jogar-em-2027.webp'
 sourceUrl: 'https://meups.com.br/especiais/os-jogos-que-mais-queremos-jogar-em-2027/'
 tags: ['PlayStation', 'Xbox', 'Nintendo', 'RPG']
+imageVerified: 'true'
 ---
 ## Olhando para o Horizonte dos Games
 
