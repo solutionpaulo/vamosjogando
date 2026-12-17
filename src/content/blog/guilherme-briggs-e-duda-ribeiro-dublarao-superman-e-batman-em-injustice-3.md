@@ -6,6 +6,7 @@ heroImage: '../../assets/guilherme-briggs-e-duda-ribeiro-dublarao-superman-e-bat
 ogImage: '../../assets/og-guilherme-briggs-e-duda-ribeiro-dublarao-superman-e-batman-em-injustice-3.webp'
 sourceUrl: 'https://meups.com.br/noticias/guilherme-briggs-e-duda-ribeiro-injustice-3/'
 tags: ['PlayStation', 'Xbox', 'DC Comics']
+imageVerified: 'true'
 ---
 ## A escolha perfeita para a dublagem
 

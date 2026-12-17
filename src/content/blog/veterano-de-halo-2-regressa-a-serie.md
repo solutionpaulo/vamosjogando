@@ -6,6 +6,7 @@ heroImage: '../../assets/veterano-de-halo-2-regressa-a-serie.webp'
 ogImage: '../../assets/og-veterano-de-halo-2-regressa-a-serie.webp'
 sourceUrl: 'https://www.eurogamer.pt/veterano-de-halo-2-regressa-a-serie'
 tags: ['Games', 'Eurogamer.pt', 'Novidades']
+imageVerified: 'true'
 ---
 ## O que aconteceu?
 

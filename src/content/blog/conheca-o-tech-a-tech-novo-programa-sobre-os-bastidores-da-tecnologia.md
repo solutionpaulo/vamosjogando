@@ -6,6 +6,7 @@ heroImage: '../../assets/conheca-o-tech-a-tech-novo-programa-sobre-os-bastidores
 ogImage: '../../assets/og-conheca-o-tech-a-tech-novo-programa-sobre-os-bastidores-da-tecnologia.webp'
 sourceUrl: 'https://canaltech.com.br/canaltech/conheca-o-tech-a-tech-novo-programa-sobre-os-bastidores-da-tecnologia/'
 tags: ['Tech a Tech', 'Canaltech', 'Inteligência Artificial', 'Hardware']
+imageVerified: 'true'
 ---
 ## Os bastidores da inovação na sua tela
 
