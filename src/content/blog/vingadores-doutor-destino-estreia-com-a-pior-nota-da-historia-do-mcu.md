@@ -6,6 +6,7 @@ heroImage: '../../assets/vingadores-doutor-destino-estreia-com-a-pior-nota-da-hi
 ogImage: '../../assets/og-vingadores-doutor-destino-estreia-com-a-pior-nota-da-historia-do-mcu.webp'
 sourceUrl: 'https://canaltech.com.br/entretenimento/vingadores-doutor-destino-estreia-com-a-pior-nota-da-historia-do-mcu/'
 tags: ['Marvel', 'Cinema', 'Heróis']
+imageVerified: 'true'
 ---
 ## A queda do império da Marvel
 
