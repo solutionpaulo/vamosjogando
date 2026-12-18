@@ -6,6 +6,7 @@ heroImage: '../../assets/youtube-music-estreia-novo-visual-com-capa-do-album-em-
 ogImage: '../../assets/og-youtube-music-estreia-novo-visual-com-capa-do-album-em-tela-cheia-usuarios-reclamam.webp'
 sourceUrl: 'https://canaltech.com.br/apps/youtube-music-estreia-novo-visual-com-capa-do-album-em-tela-cheia-usuarios-reclamam/'
 tags: ['Google', 'Streaming', 'Aplicativos']
+imageVerified: 'true'
 ---
 ## A nova interface do YouTube Music
 

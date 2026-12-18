@@ -6,6 +6,7 @@ heroImage: '../../assets/quanto-custa-abastecer-o-carro-para-viajar-nas-ferias-f
 ogImage: '../../assets/og-quanto-custa-abastecer-o-carro-para-viajar-nas-ferias-faca-as-contas.webp'
 sourceUrl: 'https://canaltech.com.br/carros/quanto-custa-abastecer-o-carro-para-viajar-nas-ferias-faca-as-contas/'
 tags: ['Automotivo', 'Viagens', 'Economia']
+imageVerified: 'true'
 ---
 ## A importância do planejamento financeiro nas férias
 
