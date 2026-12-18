@@ -6,6 +6,7 @@ heroImage: '../../assets/usuario-derrete-galaxy-s26-ultra-no-fogao-aceso-mas-cel
 ogImage: '../../assets/og-usuario-derrete-galaxy-s26-ultra-no-fogao-aceso-mas-celular-sobrevive-as-chamas.webp'
 sourceUrl: 'https://canaltech.com.br/smartphone/usuario-derrete-galaxy-s26-ultra-no-fogao-aceso-mas-celular-sobrevive-as-chamas/'
 tags: ['Samsung', 'Hardware', 'Smartphones']
+imageVerified: 'true'
 ---
 ## O incidente na cozinha que quase virou tragédia
 

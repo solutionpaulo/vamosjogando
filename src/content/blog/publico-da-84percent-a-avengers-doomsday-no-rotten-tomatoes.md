@@ -6,6 +6,7 @@ heroImage: '../../assets/publico-da-84percent-a-avengers-doomsday-no-rotten-toma
 ogImage: '../../assets/og-publico-da-84percent-a-avengers-doomsday-no-rotten-tomatoes.webp'
 sourceUrl: 'https://www.eurogamer.pt/publico-da-84-a-avengers-doomsday-no-rotten-tomatoes'
 tags: ['Marvel', 'Filmes', 'Cinema']
+imageVerified: 'true'
 ---
 ## A grande divergência no Rotten Tomatoes
 
