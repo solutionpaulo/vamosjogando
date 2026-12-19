@@ -6,6 +6,7 @@ heroImage: '../../assets/primeiro-trailer-de-ultimate-exorcist-kiyoshi.webp'
 ogImage: '../../assets/og-primeiro-trailer-de-ultimate-exorcist-kiyoshi.webp'
 sourceUrl: 'https://www.eurogamer.pt/primeiro-trailer-de-ultimate-exorcist-kiyoshi'
 tags: ['Anime', 'Manga', 'TOHO Animation']
+imageVerified: 'true'
 ---
 ## A chegada de um novo fenômeno dos animes
 

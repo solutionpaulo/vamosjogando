@@ -6,6 +6,7 @@ heroImage: '../../assets/semana-de-natal-tem-seis-lancamentos-para-ps5-veja-a-li
 ogImage: '../../assets/og-semana-de-natal-tem-seis-lancamentos-para-ps5-veja-a-lista.webp'
 sourceUrl: 'https://meups.com.br/lancamentos/semana-de-natal-tem-seis-lancamentos-para-ps5/'
 tags: ['PlayStation', 'PS5', 'Sony']
+imageVerified: 'true'
 ---
 ## O ritmo da indústria no fim de ano
 
