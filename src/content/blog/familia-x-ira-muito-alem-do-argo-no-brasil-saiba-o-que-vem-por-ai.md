@@ -6,6 +6,7 @@ heroImage: '../../assets/familia-x-ira-muito-alem-do-argo-no-brasil-saiba-o-que-
 ogImage: '../../assets/og-familia-x-ira-muito-alem-do-argo-no-brasil-saiba-o-que-vem-por-ai.webp'
 sourceUrl: 'https://canaltech.com.br/carros/familia-x-ira-muito-alem-do-argo-no-brasil-saiba-o-que-vem-por-ai/'
 tags: ['Fiat', 'Carros', 'Automotivo']
+imageVerified: 'true'
 ---
 ## A revolução da plataforma CMP no Brasil
 

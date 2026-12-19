@@ -6,6 +6,7 @@ heroImage: '../../assets/10-jogos-que-provam-que-o-switch-2-esta-no-nivel-do-ps5
 ogImage: '../../assets/og-10-jogos-que-provam-que-o-switch-2-esta-no-nivel-do-ps5-e-xbox.webp'
 sourceUrl: 'https://canaltech.com.br/games/jogos-que-colocam-switch-2-nivel-ps5-xbox/'
 tags: ['Nintendo', 'PlayStation', 'Xbox', 'Hardware']
+imageVerified: 'true'
 ---
 ## A evolução técnica do Switch 2
 
