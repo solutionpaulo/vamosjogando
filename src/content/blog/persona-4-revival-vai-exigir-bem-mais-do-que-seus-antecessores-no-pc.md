@@ -6,6 +6,7 @@ heroImage: '../../assets/persona-4-revival-vai-exigir-bem-mais-do-que-seus-antec
 ogImage: '../../assets/og-persona-4-revival-vai-exigir-bem-mais-do-que-seus-antecessores-no-pc.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/persona-4-revival-vai-exigir-bem-mais-do-que-seus-antecessores-no-pc/'
 tags: ['Steam', 'RPG', 'PC']
+imageVerified: 'true'
 ---
 ## Requisitos revelados na Steam
 

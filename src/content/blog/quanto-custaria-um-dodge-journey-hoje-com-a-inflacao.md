@@ -6,6 +6,7 @@ heroImage: '../../assets/quanto-custaria-um-dodge-journey-hoje-com-a-inflacao.we
 ogImage: '../../assets/og-quanto-custaria-um-dodge-journey-hoje-com-a-inflacao.webp'
 sourceUrl: 'https://canaltech.com.br/carros/quanto-custaria-um-dodge-journey-hoje-com-a-inflacao/'
 tags: ['Dodge', 'Stellantis', 'Carros', 'Economia']
+imageVerified: 'true'
 ---
 ## A chegada do clássico familiar
 
