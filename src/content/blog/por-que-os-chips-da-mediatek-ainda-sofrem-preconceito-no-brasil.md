@@ -6,6 +6,7 @@ heroImage: '../../assets/por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-n
 ogImage: '../../assets/og-por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-no-brasil.webp'
 sourceUrl: 'https://canaltech.com.br/smartphone/por-que-os-chips-da-mediatek-ainda-sofrem-preconceito-no-brasil/'
 tags: ['Smartphones', 'Hardware', 'MediaTek']
+imageVerified: 'true'
 ---
 ## A sombra do passado e os celulares Dual SIM
 

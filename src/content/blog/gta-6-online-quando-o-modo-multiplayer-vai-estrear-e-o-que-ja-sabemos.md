@@ -6,6 +6,7 @@ heroImage: '../../assets/gta-6-online-quando-o-modo-multiplayer-vai-estrear-e-o-
 ogImage: '../../assets/og-gta-6-online-quando-o-modo-multiplayer-vai-estrear-e-o-que-ja-sabemos.webp'
 sourceUrl: 'https://canaltech.com.br/games/gta-6-online-quando-estrear-o-que-ja-sabemos/'
 tags: ['PlayStation', 'Xbox', 'Rockstar']
+imageVerified: 'true'
 ---
 ## A estratégia de lançamento da Rockstar
 
