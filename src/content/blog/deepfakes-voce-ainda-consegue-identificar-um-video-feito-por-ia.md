@@ -6,6 +6,7 @@ heroImage: '../../assets/deepfakes-voce-ainda-consegue-identificar-um-video-feit
 ogImage: '../../assets/og-deepfakes-voce-ainda-consegue-identificar-um-video-feito-por-ia.webp'
 sourceUrl: 'https://canaltech.com.br/inteligencia-artificial/deepfakes-voce-ainda-consegue-identificar-um-video-feito-por-ia/'
 tags: ['Inteligência Artificial', 'Tecnologia', 'Segurança Digital']
+imageVerified: 'true'
 ---
 ## A ilusão perfeita e os novos golpes
 

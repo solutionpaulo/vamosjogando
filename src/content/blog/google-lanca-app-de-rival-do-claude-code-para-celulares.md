@@ -6,6 +6,7 @@ heroImage: '../../assets/google-lanca-app-de-rival-do-claude-code-para-celulares
 ogImage: '../../assets/og-google-lanca-app-de-rival-do-claude-code-para-celulares.webp'
 sourceUrl: 'https://canaltech.com.br/inteligencia-artificial/google-lanca-app-de-rival-do-claude-code-para-celulares/'
 tags: ['Google', 'Inteligência Artificial', 'Programação', 'Mobile']
+imageVerified: 'true'
 ---
 ## O controle total na palma da mão
 
