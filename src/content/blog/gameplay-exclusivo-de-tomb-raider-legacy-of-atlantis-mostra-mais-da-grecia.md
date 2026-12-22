@@ -2,10 +2,11 @@
 title: 'Gameplay de Tomb Raider: Legacy of Atlantis revela detalhes da Grécia'
 description: 'Novo vídeo de gameplay exclusivo de Tomb Raider: Legacy of Atlantis destaca cenários inéditos no Palácio do Rei Midas.'
 pubDate: 'Tue Dec 22 2026'
-heroImage: '../../assets/blog-placeholder-2.jpg'
+heroImage: '../../assets/gameplay-exclusivo-de-tomb-raider-legacy-of-atlantis-mostra-mais-da-grecia.webp'
 ogImage: '../../assets/og-gameplay-exclusivo-de-tomb-raider-legacy-of-atlantis-mostra-mais-da-grecia.webp'
 sourceUrl: 'https://meups.com.br/noticias/gameplay-exclusivo-de-tomb-raider-legacy-of-atlantis/'
 tags: ['Playstation', 'Action', 'Sony']
+imageVerified: 'true'
 ---
 ## O retorno às tumbas clássicas
 A franquia Tomb Raider continua gerando grandes expectativas entre os fãs de aventura e exploração. O novo material divulgado recentemente traz uma imersão profunda nos cenários mitológicos gregos, com destaque especial para o icônico Palácio do Rei Midas.

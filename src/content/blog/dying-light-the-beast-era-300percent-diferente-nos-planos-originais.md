@@ -6,6 +6,7 @@ heroImage: '../../assets/dying-light-the-beast-era-300percent-diferente-nos-plan
 ogImage: '../../assets/og-dying-light-the-beast-era-300percent-diferente-nos-planos-originais.webp'
 sourceUrl: 'https://meups.com.br/noticias/dying-light-the-beast-planos-originais/'
 tags: ['PlayStation', 'Xbox', 'PC']
+imageVerified: 'true'
 ---
 ## Uma reviravolta na produção
 
