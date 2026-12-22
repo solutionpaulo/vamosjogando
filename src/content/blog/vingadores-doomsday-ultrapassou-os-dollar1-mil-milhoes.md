@@ -6,6 +6,7 @@ heroImage: '../../assets/vingadores-doomsday-ultrapassou-os-dollar1-mil-milhoes.
 ogImage: '../../assets/og-vingadores-doomsday-ultrapassou-os-dollar1-mil-milhoes.webp'
 sourceUrl: 'https://www.eurogamer.pt/vingadores-doomsday-ultrapassou-os-1-mil-milhoes'
 tags: ['Cinema', 'Marvel', 'Disney']
+imageVerified: 'true'
 ---
 ## O fenômeno nas bilheterias mundiais
 

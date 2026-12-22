@@ -6,6 +6,7 @@ heroImage: '../../assets/chevrolet-quer-picape-entre-montana-e-s10-para-encarar-
 ogImage: '../../assets/og-chevrolet-quer-picape-entre-montana-e-s10-para-encarar-toro-e-mako.webp'
 sourceUrl: 'https://canaltech.com.br/carros/chevrolet-quer-picape-entre-montana-e-s10-para-encarar-toro-e-mako/'
 tags: ['Chevrolet', 'Carros', 'Automotivo']
+imageVerified: 'true'
 ---
 ## O novo peso-pesado da Chevrolet no Brasil
 
