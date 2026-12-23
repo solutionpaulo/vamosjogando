@@ -6,6 +6,7 @@ heroImage: '../../assets/samsung-e-tcl-preparam-guerra-das-tvs-para-janeiro-veja
 ogImage: '../../assets/og-samsung-e-tcl-preparam-guerra-das-tvs-para-janeiro-veja-o-que-esperar.webp'
 sourceUrl: 'https://canaltech.com.br/tv/samsung-e-tcl-preparam-guerra-das-tvs-para-janeiro-veja-o-que-esperar/'
 tags: ['Hardware', 'Tecnologia', 'Samsung']
+imageVerified: 'true'
 ---
 ## O palco está armado para a CES 2027
 

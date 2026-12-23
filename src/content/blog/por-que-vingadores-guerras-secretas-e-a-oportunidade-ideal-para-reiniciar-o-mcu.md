@@ -6,6 +6,7 @@ heroImage: '../../assets/por-que-vingadores-guerras-secretas-e-a-oportunidade-id
 ogImage: '../../assets/og-por-que-vingadores-guerras-secretas-e-a-oportunidade-ideal-para-reiniciar-o-mcu.webp'
 sourceUrl: 'https://canaltech.com.br/entretenimento/por-que-vingadores-guerras-secretas-e-a-oportunidade-ideal-para-reiniciar-o-mcu/'
 tags: ['Marvel', 'Cinema', 'Geek']
+imageVerified: 'true'
 ---
 ## O peso de um universo compartilhado
 

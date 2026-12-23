@@ -6,6 +6,7 @@ heroImage: '../../assets/jumanji-open-world-estreia-se-com-47percent-no-rotten-t
 ogImage: '../../assets/og-jumanji-open-world-estreia-se-com-47percent-no-rotten-tomatoes-a-pior-nota-da-saga.webp'
 sourceUrl: 'https://www.eurogamer.pt/jumanji-open-world-estreia-se-com-47-no-rotten-tomatoes-a-pior-nota-da-saga'
 tags: ['Cinema', 'Filmes', 'Hollywood']
+imageVerified: 'true'
 ---
 ## O tropeço da franquia nas críticas
 
