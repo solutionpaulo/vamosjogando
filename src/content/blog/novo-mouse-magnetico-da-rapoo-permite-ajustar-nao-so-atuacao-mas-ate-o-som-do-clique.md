@@ -2,10 +2,11 @@
 title: 'Mouse magnético da Rapoo deixa você mudar o som do clique'
 description: 'Novos mouses VT2 RT V2 e Master Edition V2 da Rapoo trazem switches de efeito Hall com regulagem avançada de atuação e acústica.'
 pubDate: 'Wed Dec 23 2026'
-heroImage: '../../assets/blog-placeholder-1.jpg'
+heroImage: '../../assets/og-novo-mouse-magnetico-da-rapoo-permite-ajustar-nao-so-atuacao-mas-ate-o-som-do-clique.webp'
 ogImage: '../../assets/og-novo-mouse-magnetico-da-rapoo-permite-ajustar-nao-so-atuacao-mas-ate-o-som-do-clique.webp'
 sourceUrl: 'https://www.adrenaline.com.br/perifericos/novo-mouse-magnetico-da-rapoo-permite-ajustar-nao-so-atuacao-mas-ate-o-som-do-clique/'
 tags: ['Hardware', 'FPS', 'PC']
+imageVerified: 'true'
 ---
 ## A revolução dos switches magnéticos
 
