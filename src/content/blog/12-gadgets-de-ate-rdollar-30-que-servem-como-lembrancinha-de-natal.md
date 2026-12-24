@@ -6,6 +6,7 @@ heroImage: '../../assets/12-gadgets-de-ate-rdollar-30-que-servem-como-lembrancin
 ogImage: '../../assets/og-12-gadgets-de-ate-rdollar-30-que-servem-como-lembrancinha-de-natal.webp'
 sourceUrl: 'https://canaltech.com.br/produtos/12-gadgets-de-ate-r-30-que-servem-como-lembrancinha-de-natal/'
 tags: ['Hardware', 'Smartphones', 'Acessórios']
+imageVerified: 'true'
 ---
 ## Gadgets acessíveis para o fim de ano
 

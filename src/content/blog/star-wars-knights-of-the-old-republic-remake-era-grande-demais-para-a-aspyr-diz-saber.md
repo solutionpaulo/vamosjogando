@@ -6,6 +6,7 @@ heroImage: '../../assets/star-wars-knights-of-the-old-republic-remake-era-grande
 ogImage: '../../assets/og-star-wars-knights-of-the-old-republic-remake-era-grande-demais-para-a-aspyr-diz-saber.webp'
 sourceUrl: 'https://meups.com.br/noticias/star-wars-knights-of-the-old-republic-remake-grande-aspyr/'
 tags: ['PlayStation', 'RPG', 'Star Wars']
+imageVerified: 'true'
 ---
 ## Os bastidores do projeto ambicioso
 
