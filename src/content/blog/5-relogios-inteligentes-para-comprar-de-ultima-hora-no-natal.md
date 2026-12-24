@@ -6,6 +6,7 @@ heroImage: '../../assets/5-relogios-inteligentes-para-comprar-de-ultima-hora-no-
 ogImage: '../../assets/og-5-relogios-inteligentes-para-comprar-de-ultima-hora-no-natal.webp'
 sourceUrl: 'https://canaltech.com.br/smartwatch/5-relogios-inteligentes-para-comprar-de-ultima-hora-no-natal/'
 tags: ['Hardware', 'Samsung', 'Xiaomi', 'Smartwatch']
+imageVerified: 'true'
 ---
 ## O desafio dos presentes de última hora
 

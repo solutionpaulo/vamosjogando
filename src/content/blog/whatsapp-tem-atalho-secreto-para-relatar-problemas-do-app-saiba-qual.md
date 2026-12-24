@@ -6,6 +6,7 @@ heroImage: '../../assets/whatsapp-tem-atalho-secreto-para-relatar-problemas-do-a
 ogImage: '../../assets/og-whatsapp-tem-atalho-secreto-para-relatar-problemas-do-app-saiba-qual.webp'
 sourceUrl: 'https://canaltech.com.br/apps/whatsapp-tem-atalho-secreto-para-relatar-problemas/'
 tags: ['WhatsApp', 'Mobile', 'Tecnologia', 'Android']
+imageVerified: 'true'
 ---
 ## O truque que você não conhecia
 
