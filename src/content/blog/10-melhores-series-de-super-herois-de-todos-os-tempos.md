@@ -6,6 +6,7 @@ heroImage: '../../assets/10-melhores-series-de-super-herois-de-todos-os-tempos.w
 ogImage: '../../assets/og-10-melhores-series-de-super-herois-de-todos-os-tempos.webp'
 sourceUrl: 'https://canaltech.com.br/entretenimento/melhores-series-de-super-herois-todos-os-tempos/'
 tags: ['Series', 'Marvel', 'DC', 'Streaming']
+imageVerified: 'true'
 ---
 ## O poder das adaptações na telinha
 

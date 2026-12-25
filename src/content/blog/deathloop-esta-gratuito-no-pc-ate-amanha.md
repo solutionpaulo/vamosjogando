@@ -6,6 +6,7 @@ heroImage: '../../assets/deathloop-esta-gratuito-no-pc-ate-amanha.webp'
 ogImage: '../../assets/og-deathloop-esta-gratuito-no-pc-ate-amanha.webp'
 sourceUrl: 'https://www.eurogamer.pt/deathloop-esta-gratuito-no-pc-ate-amanha'
 tags: ['Games', 'Eurogamer.pt', 'Novidades']
+imageVerified: 'true'
 ---
 ## O que aconteceu?
 

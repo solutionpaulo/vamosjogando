@@ -6,6 +6,7 @@ heroImage: '../../assets/asus-rog-g1000-edition-20-com-case-holografico-aparece-
 ogImage: '../../assets/og-asus-rog-g1000-edition-20-com-case-holografico-aparece-na-europa-custando-euro-14999.webp'
 sourceUrl: 'https://www.adrenaline.com.br/asus/asus-rog-g1000-edition-20-com-case-holografico-aparece-na-europa-custando-e-14-999/'
 tags: ['ASUS', 'Hardware', 'PC Gaming']
+imageVerified: 'true'
 ---
 ## O monstro de 15 mil euros
 
