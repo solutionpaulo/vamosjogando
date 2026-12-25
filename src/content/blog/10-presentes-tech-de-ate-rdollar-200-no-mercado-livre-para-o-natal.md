@@ -6,6 +6,7 @@ heroImage: '../../assets/10-presentes-tech-de-ate-rdollar-200-no-mercado-livre-p
 ogImage: '../../assets/og-10-presentes-tech-de-ate-rdollar-200-no-mercado-livre-para-o-natal.webp'
 sourceUrl: 'https://canaltech.com.br/produtos/x-presentes-tech-de-ate-r-200-no-mercado-livre-para-o-natal/'
 tags: ['Hardware', 'Periféricos', 'Mercado Livre']
+imageVerified: 'true'
 ---
 ## Tecnologia de última hora sem dor de cabeça
 
