@@ -6,6 +6,7 @@ heroImage: '../../assets/playstation-store-recebeu-cinco-novos-jogos-gratuitos-p
 ogImage: '../../assets/og-playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4.webp'
 sourceUrl: 'https://www.eurogamer.pt/playstation-store-recebeu-cinco-novos-jogos-gratuitos-para-ps5-e-ps4'
 tags: ['PlayStation', 'PS5', 'PS4', 'Sony']
+imageVerified: 'true'
 ---
 ## Variedade sem custo adicional na sua biblioteca
 

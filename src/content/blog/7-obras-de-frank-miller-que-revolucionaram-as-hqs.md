@@ -6,6 +6,7 @@ heroImage: '../../assets/7-obras-de-frank-miller-que-revolucionaram-as-hqs.webp'
 ogImage: '../../assets/og-7-obras-de-frank-miller-que-revolucionaram-as-hqs.webp'
 sourceUrl: 'https://canaltech.com.br/entretenimento/obras-de-frank-miller-que-revolucionaram-as-hqs/'
 tags: ['Quadrinhos', 'Cultura Pop', 'Batman', 'Geek']
+imageVerified: 'true'
 ---
 ## A revolução das HQs sombrias
 
