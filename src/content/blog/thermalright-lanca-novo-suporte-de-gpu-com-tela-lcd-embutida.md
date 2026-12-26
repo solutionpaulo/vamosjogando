@@ -2,10 +2,11 @@
 title: 'Thermalright lança suporte de GPU com tela LCD integrada'
 description: 'A Thermalright inova no mercado de hardware ao lançar um suporte para placa de vídeo equipado com uma tela LCD vertical.'
 pubDate: 'Sat Dec 26 2026'
-heroImage: '../../assets/thermalright-lanca-novo-suporte-de-gpu-com-tela-lcd-embutida.webp'
+heroImage: '../../assets/og-thermalright-lanca-novo-suporte-de-gpu-com-tela-lcd-embutida.webp'
 ogImage: '../../assets/og-thermalright-lanca-novo-suporte-de-gpu-com-tela-lcd-embutida.webp'
 sourceUrl: 'https://www.adrenaline.com.br/hardware/thermalright-lanca-novo-suporte-de-gpu-com-tela-lcd-embutida/'
 tags: ['Hardware', 'PC Gamer', 'Thermalright']
+imageVerified: 'true'
 ---
 ## Customização e utilidade no gabinete
 

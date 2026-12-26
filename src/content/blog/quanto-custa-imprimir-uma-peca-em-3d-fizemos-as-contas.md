@@ -6,6 +6,7 @@ heroImage: '../../assets/quanto-custa-imprimir-uma-peca-em-3d-fizemos-as-contas.
 ogImage: '../../assets/og-quanto-custa-imprimir-uma-peca-em-3d-fizemos-as-contas.webp'
 sourceUrl: 'https://canaltech.com.br/produtos/quanto-custa-imprimir-uma-peca-em-3d-fizemos-as-contas/'
 tags: ['Hardware', 'PC Gaming', 'Setup']
+imageVerified: 'true'
 ---
 ## A ilusão do filamento barato
 
