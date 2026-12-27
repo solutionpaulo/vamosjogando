@@ -6,6 +6,7 @@ heroImage: '../../assets/disney-e-lider-em-hollywood-com-a-ajuda-de-vingadores-d
 ogImage: '../../assets/og-disney-e-lider-em-hollywood-com-a-ajuda-de-vingadores-doomsday.webp'
 sourceUrl: 'https://www.eurogamer.pt/disney-e-lider-em-hollywood-com-a-ajuda-de-vingadores-doomsday'
 tags: ['Marvel', 'Cinema', 'Disney']
+imageVerified: 'true'
 ---
 ## O domínio absoluto da Disney nas bilheterias
 

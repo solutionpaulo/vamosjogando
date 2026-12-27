@@ -6,6 +6,7 @@ heroImage: '../../assets/rumor-intergalactic-chega-no-outono.webp'
 ogImage: '../../assets/og-rumor-intergalactic-chega-no-outono.webp'
 sourceUrl: 'https://www.eurogamer.pt/rumor-intergalactic-chega-no-outono'
 tags: ['PlayStation', 'NaughtyDog', 'Rumores']
+imageVerified: 'true'
 ---
 ## A estratégia de final de geração da Naughty Dog
 
