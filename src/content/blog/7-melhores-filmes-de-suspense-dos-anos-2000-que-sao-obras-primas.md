@@ -6,6 +6,7 @@ heroImage: '../../assets/7-melhores-filmes-de-suspense-dos-anos-2000-que-sao-obr
 ogImage: '../../assets/og-7-melhores-filmes-de-suspense-dos-anos-2000-que-sao-obras-primas.webp'
 sourceUrl: 'https://canaltech.com.br/entretenimento/melhores-filmes-suspense-anos-2000-obras-primas/'
 tags: ['Cinema', 'Suspense', 'Streaming']
+imageVerified: 'true'
 ---
 ## A Era de Ouro do Thriller Psicológico
 

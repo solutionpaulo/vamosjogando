@@ -6,6 +6,7 @@ heroImage: '../../assets/ascensao-chinesa-6-jogos-que-comprovam-que-a-china-e-um
 ogImage: '../../assets/og-ascensao-chinesa-6-jogos-que-comprovam-que-a-china-e-uma-forca-no-mercado.webp'
 sourceUrl: 'https://canaltech.com.br/games/ascensao-chinesa-jogos-que-mostram-a-china-como-forca-nos-games/'
 tags: ['Steam', 'RPG', 'PlayStation']
+imageVerified: 'true'
 ---
 ## O Novo Momento do Mercado Chinês
 
