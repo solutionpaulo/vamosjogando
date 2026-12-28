@@ -6,6 +6,7 @@ heroImage: '../../assets/como-o-brasil-ganhou-peso-na-estrategia-global-da-logit
 ogImage: '../../assets/og-como-o-brasil-ganhou-peso-na-estrategia-global-da-logitech-em-2026.webp'
 sourceUrl: 'https://canaltech.com.br/hardware/logitech-brasil-estrategia-global-ceo-hanneke-faber/'
 tags: ['Hardware', 'PC Gaming', 'Periféricos', 'Logitech']
+imageVerified: 'true'
 ---
 ## O peso do Brasil na estratégia global
 

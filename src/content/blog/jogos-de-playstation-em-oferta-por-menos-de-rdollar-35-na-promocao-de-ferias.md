@@ -6,6 +6,7 @@ heroImage: '../../assets/jogos-de-playstation-em-oferta-por-menos-de-rdollar-35-
 ogImage: '../../assets/og-jogos-de-playstation-em-oferta-por-menos-de-rdollar-35-na-promocao-de-ferias.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/playstation/jogos-de-playstation-em-oferta-por-menos-de-35-reais-aproveite/'
 tags: ['PlayStation', 'PS5', 'PS4', 'Promoções']
+imageVerified: 'true'
 ---
 ## Garanta seus jogos sem gastar muito
 
