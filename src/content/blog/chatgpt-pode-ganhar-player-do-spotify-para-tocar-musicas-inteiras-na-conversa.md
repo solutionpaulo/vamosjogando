@@ -6,6 +6,7 @@ heroImage: '../../assets/chatgpt-pode-ganhar-player-do-spotify-para-tocar-musica
 ogImage: '../../assets/og-chatgpt-pode-ganhar-player-do-spotify-para-tocar-musicas-inteiras-na-conversa.webp'
 sourceUrl: 'https://canaltech.com.br/apps/chatgpt-pode-ganhar-player-do-spotify-para-tocar-musicas-inteiras-na-conversa/'
 tags: ['Spotify', 'ChatGPT', 'Streaming', 'Tecnologia']
+imageVerified: 'true'
 ---
 ## A revolução sonora no ChatGPT
 

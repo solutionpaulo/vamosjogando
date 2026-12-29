@@ -6,6 +6,7 @@ heroImage: '../../assets/lg-anuncia-notebook-gamer-de-17-mais-leve-do-mundo-com-
 ogImage: '../../assets/og-lg-anuncia-notebook-gamer-de-17-mais-leve-do-mundo-com-rtx-5060.webp'
 sourceUrl: 'https://canaltech.com.br/notebook/lg-anuncia-notebook-gamer-de-17-mais-leve-do-mundo-com-rtx-5060/'
 tags: ['Hardware', 'LG', 'PC Gaming']
+imageVerified: 'true'
 ---
 ## A revolução dos portáteis extragrandes
 
