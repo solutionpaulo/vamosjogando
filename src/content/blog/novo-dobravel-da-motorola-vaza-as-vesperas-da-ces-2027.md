@@ -6,6 +6,7 @@ heroImage: '../../assets/novo-dobravel-da-motorola-vaza-as-vesperas-da-ces-2027.
 ogImage: '../../assets/og-novo-dobravel-da-motorola-vaza-as-vesperas-da-ces-2027.webp'
 sourceUrl: 'https://canaltech.com.br/smartphone/novo-dobravel-da-motorola-vaza-as-vesperas-da-ces-2027/'
 tags: ['Motorola', 'Smartphones', 'Hardware', 'Android']
+imageVerified: 'true'
 ---
 ## O que esperar do novo dobrável da Motorola
 
