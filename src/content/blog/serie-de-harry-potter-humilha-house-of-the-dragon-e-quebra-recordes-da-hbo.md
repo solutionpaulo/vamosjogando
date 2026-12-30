@@ -6,6 +6,7 @@ heroImage: '../../assets/serie-de-harry-potter-humilha-house-of-the-dragon-e-que
 ogImage: '../../assets/og-serie-de-harry-potter-humilha-house-of-the-dragon-e-quebra-recordes-da-hbo.webp'
 sourceUrl: 'https://canaltech.com.br/entretenimento/serie-de-harry-potter-humilha-house-of-the-dragon-e-quebra-recordes-da-hbo/'
 tags: ['Streaming', 'HBO', 'Séries']
+imageVerified: 'true'
 ---
 ## O Fenômeno da HBO Max
 

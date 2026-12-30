@@ -6,6 +6,7 @@ heroImage: '../../assets/erro-misterioso-impede-jogos-antigos-de-ps3-de-rodarem-
 ogImage: '../../assets/og-erro-misterioso-impede-jogos-antigos-de-ps3-de-rodarem-mesmo-com-disco-intacto.webp'
 sourceUrl: 'https://canaltech.com.br/games/erro-misterioso-impede-jogos-antigos-de-ps3-de-rodarem-mesmo-com-disco-intacto/'
 tags: ['PlayStation', 'Sony', 'Retroaming', 'Hardware']
+imageVerified: 'true'
 ---
 ## O mistério dos discos mudos
 
