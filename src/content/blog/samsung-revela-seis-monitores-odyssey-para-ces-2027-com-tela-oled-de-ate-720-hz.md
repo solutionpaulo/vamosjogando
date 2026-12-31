@@ -6,6 +6,7 @@ heroImage: '../../assets/samsung-revela-seis-monitores-odyssey-para-ces-2027-com
 ogImage: '../../assets/og-samsung-revela-seis-monitores-odyssey-para-ces-2027-com-tela-oled-de-ate-720-hz.webp'
 sourceUrl: 'https://canaltech.com.br/hardware/samsung-revela-seis-monitores-odyssey-para-ces-2027-com-tela-oled-de-ate-720-hz/'
 tags: ['Hardware', 'Samsung', 'PC Gaming']
+imageVerified: 'true'
 ---
 ## A revolução dos painéis OLED na CES 2027
 

@@ -6,6 +6,7 @@ heroImage: '../../assets/8-melhores-jogos-indie-lancados-em-2026.webp'
 ogImage: '../../assets/og-8-melhores-jogos-indie-lancados-em-2026.webp'
 sourceUrl: 'https://canaltech.com.br/games/melhores-jogos-indie-lancados-2026/'
 tags: ['PC', 'Steam', 'RPG', 'Roguelite']
+imageVerified: 'true'
 ---
 ## A força dos indies em 2026
 

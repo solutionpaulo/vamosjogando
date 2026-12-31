@@ -6,6 +6,7 @@ heroImage: '../../assets/playstation-plus-vai-perder-estes-3-jogos-em-janeiro.we
 ogImage: '../../assets/og-playstation-plus-vai-perder-estes-3-jogos-em-janeiro.webp'
 sourceUrl: 'https://www.eurogamer.pt/playstation-plus-vai-perder-estes-3-jogos-em-janeiro'
 tags: ['PlayStation', 'Sony', 'PS Plus']
+imageVerified: 'true'
 ---
 ## O fim do prazo para os jogos de dezembro
 
