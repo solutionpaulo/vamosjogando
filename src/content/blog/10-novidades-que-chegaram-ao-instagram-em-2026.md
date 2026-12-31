@@ -6,6 +6,7 @@ heroImage: '../../assets/10-novidades-que-chegaram-ao-instagram-em-2026.webp'
 ogImage: '../../assets/og-10-novidades-que-chegaram-ao-instagram-em-2026.webp'
 sourceUrl: 'https://canaltech.com.br/apps/10-novidades-que-chegaram-ao-instagram-em-2026/'
 tags: ['Instagram', 'Streaming', 'Conteúdo']
+imageVerified: 'true'
 ---
 ## A evolução do Instagram em 2026
 
