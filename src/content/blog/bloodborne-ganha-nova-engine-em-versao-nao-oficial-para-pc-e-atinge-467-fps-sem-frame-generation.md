@@ -6,6 +6,7 @@ heroImage: '../../assets/bloodborne-ganha-nova-engine-em-versao-nao-oficial-para
 ogImage: '../../assets/og-bloodborne-ganha-nova-engine-em-versao-nao-oficial-para-pc-e-atinge-467-fps-sem-frame-generation.webp'
 sourceUrl: 'https://www.adrenaline.com.br/games/bloodborne-ganha-nova-engine-em-versao-nao-oficial-para-pc-e-atinge-467-fps-sem-frame-generation/'
 tags: ['Playstation', 'RPG', 'Steam', 'Modding']
+imageVerified: 'true'
 ---
 ## A façanha da comunidade modder
 

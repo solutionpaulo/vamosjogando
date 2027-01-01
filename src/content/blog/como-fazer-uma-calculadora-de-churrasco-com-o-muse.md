@@ -6,6 +6,7 @@ heroImage: '../../assets/como-fazer-uma-calculadora-de-churrasco-com-o-muse.webp
 ogImage: '../../assets/og-como-fazer-uma-calculadora-de-churrasco-com-o-muse.webp'
 sourceUrl: 'https://canaltech.com.br/apps/como-fazer-uma-calculadora-de-churrasco-com-o-muse/'
 tags: ['Inteligência Artificial', 'Meta', 'Mobile', 'Tecnologia']
+imageVerified: 'true'
 ---
 ## O fim dos perrengues na organização
 
