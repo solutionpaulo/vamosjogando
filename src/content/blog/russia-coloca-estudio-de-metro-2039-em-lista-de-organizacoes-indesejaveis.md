@@ -6,6 +6,7 @@ heroImage: '../../assets/russia-coloca-estudio-de-metro-2039-em-lista-de-organiz
 ogImage: '../../assets/og-russia-coloca-estudio-de-metro-2039-em-lista-de-organizacoes-indesejaveis.webp'
 sourceUrl: 'https://meups.com.br/noticias/russia-metro-2039-organizacoes-indesejaveis/'
 tags: ['Metro', 'FPS', 'Steam', 'PlayStation']
+imageVerified: 'true'
 ---
 ## O cerco aos desenvolvedores
 

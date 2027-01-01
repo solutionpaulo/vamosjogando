@@ -6,6 +6,7 @@ heroImage: '../../assets/alan-wake-3-diretor-da-remedy-da-pistas-sobre-novo-jogo
 ogImage: '../../assets/og-alan-wake-3-diretor-da-remedy-da-pistas-sobre-novo-jogo-da-franquia.webp'
 sourceUrl: 'https://meups.com.br/noticias/alan-wake-3-remedy-pistas-novo-jogo/'
 tags: ['PlayStation', 'Xbox', 'PC', 'Terror']
+imageVerified: 'true'
 ---
 ## O futuro do escritor mais famoso dos games
 

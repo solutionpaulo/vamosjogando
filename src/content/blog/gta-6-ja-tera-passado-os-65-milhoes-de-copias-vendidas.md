@@ -6,6 +6,7 @@ heroImage: '../../assets/gta-6-ja-tera-passado-os-65-milhoes-de-copias-vendidas.
 ogImage: '../../assets/og-gta-6-ja-tera-passado-os-65-milhoes-de-copias-vendidas.webp'
 sourceUrl: 'https://www.eurogamer.pt/gta-6-ja-tera-passado-os-65-milhoes-de-copias-vendidas'
 tags: ['PlayStation', 'Xbox', 'Rockstar']
+imageVerified: 'true'
 ---
 ## O Fenômeno de Vendas da Rockstar
 
