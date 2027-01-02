@@ -6,6 +6,7 @@ heroImage: '../../assets/ainda-vale-a-pena-comprar-uma-geforce-rtx-3050-em-2027.
 ogImage: '../../assets/og-ainda-vale-a-pena-comprar-uma-geforce-rtx-3050-em-2027.webp'
 sourceUrl: 'https://canaltech.com.br/hardware/geforce-rtx-3050-ainda-vale-a-pena-em-2027/'
 tags: ['Hardware', 'NVIDIA', 'Placas de Vídeo', 'PC Gamer']
+imageVerified: 'true'
 ---
 ## O dilema das placas de entrada
 

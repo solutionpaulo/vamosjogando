@@ -6,6 +6,7 @@ heroImage: '../../assets/8-apps-e-servicos-que-completam-10-anos-em-2027.webp'
 ogImage: '../../assets/og-8-apps-e-servicos-que-completam-10-anos-em-2027.webp'
 sourceUrl: 'https://canaltech.com.br/apps/8-apps-e-servicos-que-completam-10-anos-em-2027/'
 tags: ['Android', 'Google', 'Microsoft', 'Mobile']
+imageVerified: 'true'
 ---
 ## Uma década de transformação digital
 
